@@ -1,0 +1,357 @@
+hello test<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiếng nói học viên · Chiến lược Marketing cho nhà quản trị · thầy Nam</title>
+<meta name="description" content="Toàn bộ review của học viên về các buổi học môn Chiến lược Marketing cho nhà quản trị – UEH, giảng viên Nguyễn Phương Nam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+--teal:#005f69; --teal-2:#0b7a85; --teal-soft:#e3f0ee;
+--orange:#f26f33; --orange-soft:#fde9de;
+--ink:#1b2629; --muted:#5d6b6e; --line:#e7e1d7;
+--paper:#fbf7f1; --card:#ffffff;
+--radius:18px; --shadow:0 10px 30px -12px rgba(0,60,66,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Be Vietnam Pro',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:16px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.serif{font-family:'Playfair Display',Georgia,serif}
+nav{position:sticky;top:0;z-index:50;background:rgba(251,247,241,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;white-space:nowrap}
+.brand .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--teal),var(--orange));display:grid;place-items:center;color:#fff;font-size:14px}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links a{text-decoration:none;font-size:14px;color:var(--muted);padding:8px 12px;border-radius:999px;white-space:nowrap;transition:.2s}
+.links a:hover{background:var(--teal-soft);color:var(--teal)}
+.hero{position:relative;overflow:hidden;padding:88px 0 72px}
+.hero:before{content:"";position:absolute;right:-180px;top:-160px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(242,111,51,.20),transparent 65%)}
+.hero:after{content:"";position:absolute;left:-200px;bottom:-260px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(0,95,105,.16),transparent 65%)}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);background:var(--teal-soft);padding:7px 14px;border-radius:999px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(44px,7vw,86px);line-height:1.03;margin:22px 0 18px;letter-spacing:-.01em}
+.hero h1 em{color:var(--orange);font-style:italic}
+.hero p.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:720px}
+.hero .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.pill{font-size:13.5px;border:1px solid var(--line);background:#fff;padding:6px 13px;border-radius:999px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.stat{background:var(--card);border-radius:var(--radius);padding:22px 22px 18px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.stat b{display:block;font-family:'Playfair Display',serif;font-size:44px;line-height:1;color:var(--teal)}
+.stat:nth-child(2) b{color:var(--orange)}
+.stat span{font-size:14px;color:var(--muted)}
+section{padding:80px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+.sec-head h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,46px);line-height:1.1}
+.sec-head p{color:var(--muted);max-width:520px}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);margin-bottom:8px}
+.quotes{columns:3 300px;column-gap:20px}
+.quote{break-inside:avoid;margin-bottom:20px;background:var(--card);border-radius:var(--radius);padding:26px 24px 20px;border:1px solid var(--line);position:relative;transition:transform .25s,box-shadow .25s;cursor:pointer}
+.quote:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.quote:before{content:"“";font-family:'Playfair Display',serif;font-size:72px;line-height:.6;color:var(--orange);opacity:.35;position:absolute;top:22px;left:18px}
+.quote p{font-family:'Playfair Display',serif;font-style:italic;font-size:19px;line-height:1.5;padding-top:14px}
+.quote .who{margin-top:14px;font-size:13.5px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.quote.feat{background:var(--teal);color:#fff;border:none}
+.quote.feat .who{color:#bfe0dd}
+.quote.feat:before{color:#fff;opacity:.3}
+.dark{background:#0f3438;color:#eef6f4}
+.dark .sec-head p{color:#a9c6c2}
+.themes{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.theme{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:28px}
+.theme h3{font-size:20px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.theme h3 i{font-style:normal;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:rgba(242,111,51,.18);font-size:18px}
+.theme ul{list-style:none;display:grid;gap:12px}
+.theme li{padding-left:22px;position:relative;color:#d3e5e2;font-size:15.5px}
+.theme li:before{content:"";position:absolute;left:0;top:10px;width:9px;height:9px;border-radius:50%;background:var(--orange)}
+.theme.good li:before{background:#5fd0c0}
+.kw{margin-top:22px;display:grid;gap:10px}
+.kw-row{display:grid;grid-template-columns:170px 1fr 40px;align-items:center;gap:12px;font-size:14.5px}
+.kw-bar{height:10px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.kw-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#5fd0c0,var(--orange));width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.kw-row b{text-align:right;color:#fff}
+.timeline{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;position:relative}
+.timeline:before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:repeating-linear-gradient(90deg,var(--teal) 0 8px,transparent 8px 14px);opacity:.35}
+.step{position:relative;cursor:pointer;text-align:left;background:none;border:none;font:inherit;color:inherit}
+.step .node{width:56px;height:56px;border-radius:50%;background:#fff;border:2px solid var(--teal);display:grid;place-items:center;font-weight:700;color:var(--teal);font-size:15px;position:relative;z-index:1;transition:.25s}
+.step:hover .node,.step.active .node{background:var(--teal);color:#fff;transform:scale(1.06)}
+.step .date{font-weight:700;margin-top:14px;font-size:15px}
+.step .topic{font-size:13.5px;color:var(--muted);line-height:1.45;margin-top:4px}
+.step .cnt{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:var(--orange);background:var(--orange-soft);padding:2px 9px;border-radius:99px}
+.students{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.stu{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;text-align:center;cursor:pointer;transition:.25s;font:inherit;color:inherit}
+.stu:hover,.stu.active{border-color:var(--teal);box-shadow:var(--shadow);transform:translateY(-3px)}
+.avatar{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:21px}
+.stu h4{font-size:15.5px;line-height:1.3}
+.stu small{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.dots{display:flex;justify-content:center;gap:4px;margin-top:10px}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--orange);opacity:.85}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:10px;background:var(--paper);border-radius:12px;padding:10px 14px}
+.search input{border:none;background:none;outline:none;font:inherit;width:100%}
+select{font:inherit;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;color:var(--ink)}
+.reset{font:inherit;border:none;background:var(--teal-soft);color:var(--teal);padding:10px 16px;border-radius:12px;cursor:pointer;font-weight:600}
+.result-info{font-size:14px;color:var(--muted);margin:-10px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;animation:fade .4s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.rv-top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.rv-top .avatar{width:42px;height:42px;font-size:15px;margin:0}
+.rv-top b{display:block;font-size:15.5px}
+.rv-top span{font-size:13px;color:var(--muted)}
+.tag{margin-left:auto;font-size:12.5px;font-weight:600;background:var(--teal-soft);color:var(--teal);padding:4px 10px;border-radius:99px;white-space:nowrap}
+.rv-body{font-size:15px;color:#2f3c3f;white-space:pre-line;position:relative;max-height:220px;overflow:hidden;transition:max-height .5s}
+.rv-body.open{max-height:none}
+.rv-body:not(.open).long:after{content:"";position:absolute;left:0;right:0;bottom:0;height:80px;background:linear-gradient(transparent,#fff)}
+.more{margin-top:12px;align-self:flex-start;background:none;border:none;color:var(--orange);font:inherit;font-weight:600;cursor:pointer;padding:0}
+mark{background:#ffe3a3;border-radius:3px;padding:0 2px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:50px}
+.diary{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:start}
+.diary-intro h2{font-family:'Playfair Display',serif;font-size:clamp(32px,4vw,46px);line-height:1.1;margin-bottom:14px}
+.diary-intro p{color:var(--muted)}
+.notebook{background:#fffdf8;border-radius:var(--radius);box-shadow:var(--shadow);padding:34px 34px 34px 64px;position:relative;
+background-image:linear-gradient(90deg,transparent 46px,rgba(242,111,51,.35) 46px,rgba(242,111,51,.35) 48px,transparent 48px),repeating-linear-gradient(transparent 0 31px,#e8eef0 31px 32px);line-height:32px}
+.notebook h3{font-family:'Playfair Display',serif;font-size:24px;line-height:32px;color:var(--teal)}
+.notebook .d{color:var(--orange);font-weight:600}
+.notebook p{font-size:15.5px}
+.notebook p.t{font-weight:700;color:var(--teal)}
+footer{background:#0f3438;color:#a9c6c2;padding:48px 0;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#fff}
+footer a{color:#fff}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+.top{position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;background:var(--orange);color:#fff;border:none;font-size:20px;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s}
+.top.show{opacity:1;pointer-events:auto}
+@media (max-width:980px){
+.students{grid-template-columns:repeat(3,1fr)}
+.timeline{grid-template-columns:repeat(4,1fr);row-gap:28px}
+.timeline:before{display:none}
+.diary{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+.stats{grid-template-columns:repeat(2,1fr)}
+.themes,.grid{grid-template-columns:1fr}
+.students{grid-template-columns:repeat(2,1fr)}
+.timeline{grid-template-columns:repeat(2,1fr)}
+.kw-row{grid-template-columns:120px 1fr 32px}
+.links{display:none}
+.notebook{padding:26px 20px 26px 54px}
+section{padding:60px 0}
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="wrap">
+<a class="brand" href="#top"><span class="dot">✦</span>Tiếng nói học viên</a>
+<div class="links">
+<a href="#trich-dan">Trích dẫn</a>
+<a href="#chu-de">Học viên nói gì</a>
+<a href="#hanh-trinh">Hành trình</a>
+<a href="#hoc-vien">Học viên</a>
+<a href="#review">Tất cả review</a>
+<a href="#nhat-ky">Nhật ký giảng viên</a>
+</div>
+</div>
+</nav>
+<header class="hero" id="top">
+<div class="wrap">
+<span class="eyebrow">UEH · Khoa Quản trị · Học kỳ cuối 2026</span>
+<h1>Tiếng nói <em>học viên</em><br>sau từng buổi học</h1>
+<p class="lead">Toàn bộ những bài review mà học viên lớp <b>Chiến lược Marketing cho nhà quản trị</b> đã viết sau mỗi buổi học với thầy <b>Nguyễn Phương Nam</b>: cảm nhận, điều tâm đắc, những câu chuyện còn nhớ, và cả những góp ý thẳng thắn.</p>
+<div class="meta">
+<span class="pill">📍 Cơ sở H</span>
+<span class="pill">🌙 Lớp tối Thứ 4 & Thứ 6</span>
+<span class="pill">🗓️ 11/11 – 04/12/2026</span>
+<span class="pill">👨‍🏫 GV: Nguyễn Phương Nam</span>
+</div>
+<div class="stats">
+<div class="stat"><b data-count="students">0</b><span>học viên gửi review</span></div>
+<div class="stat"><b data-count="reviews">0</b><span>bài review</span></div>
+<div class="stat"><b data-count="sessions">0</b><span>buổi học được ghi lại</span></div>
+<div class="stat"><b data-count="words">0</b><span>chữ cảm nhận</span></div>
+</div>
+</div>
+</header>
+<section id="trich-dan">
+<div class="wrap">
+<div class="sec-head reveal">
+<div><div class="kicker">Trích dẫn tiêu biểu</div><h2>Những câu nói đọng lại</h2></div>
+<p>Nguyên văn từ bài review của học viên. Bấm vào một trích dẫn để đọc mọi review của học viên đó.</p>
+</div>
+<div class="quotes" id="quotes"></div>
+</div>
+</section>
+<section class="dark" id="chu-de">
+<div class="wrap">
+<div class="sec-head reveal">
+<div><div class="kicker">Tổng hợp</div><h2>Học viên nói gì?</h2></div>
+<p>Các ý được nhắc lại nhiều lần trong các bài review, gồm cả điều học viên trân trọng và những góp ý để buổi học tốt hơn.</p>
+</div>
+<div class="themes">
+<div class="theme good reveal">
+<h3><i>💚</i>Điều học viên trân trọng</h3>
+<ul>
+<li><b>Câu chuyện thực tế</b>: lý thuyết được minh họa bằng trải nghiệm kinh doanh, bất động sản, đầu tư của thầy nên dễ hiểu, dễ nhớ.</li>
+<li><b>Năng lượng và không khí lớp</b>: văn nghệ, làm quen, trò chơi giúp lớp tối sau giờ làm vẫn tỉnh táo và gắn kết.</li>
+<li><b>Công cụ số và AI</b>: so sánh Claude, Gemini, ChatGPT; tạo infographic; Zalo Bot Creator; TradingView, CNBC…</li>
+<li><b>Liên hệ với công việc của chính mình</b>: từ tư vấn trang sức, ngân hàng đến kinh doanh gia đình.</li>
+<li><b>Thực hành</b>: hoạt động "Giám đốc Marketing nhí", khảo sát cửa hàng trên đường Trần Quang Diệu.</li>
+</ul>
+</div>
+<div class="theme reveal">
+<h3><i>💡</i>Góp ý để tốt hơn</h3>
+<ul>
+<li>Cân đối thời lượng giữa phần chia sẻ và phần lý thuyết; mỗi câu chuyện nên <b>chốt lại bằng một khái niệm</b> của bài.</li>
+<li>Học viên hệ Vừa làm vừa học mong buổi học <b>gọn hơn, kết thúc sớm hơn</b> khi đã xong nội dung.</li>
+<li>Tóm tắt <b>ý trọng tâm cuối buổi</b> và gợi ý phần nên tự đọc thêm ở nhà.</li>
+<li>Tận dụng lớp đa ngành: <b>mời học viên chia sẻ góc nhìn</b> từ lĩnh vực của mình.</li>
+</ul>
+<div class="kw" id="kw"></div>
+</div>
+</div>
+</div>
+</section>
+<section id="hanh-trinh">
+<div class="wrap">
+<div class="sec-head reveal">
+<div><div class="kicker">Hành trình môn học</div><h2>8 buổi học qua lời học viên</h2></div>
+<p>Bấm vào một buổi để xem tất cả review của buổi đó.</p>
+</div>
+<div class="timeline" id="timeline"></div>
+</div>
+</section>
+<section id="hoc-vien" style="padding-top:20px">
+<div class="wrap">
+<div class="sec-head reveal">
+<div><div class="kicker">Học viên</div><h2>Những người đã viết</h2></div>
+<p>Mỗi chấm cam là một bài review. Bấm vào tên để đọc toàn bộ review của học viên đó.</p>
+</div>
+<div class="students" id="students"></div>
+</div>
+</section>
+<section id="review" style="padding-top:20px">
+<div class="wrap">
+<div class="sec-head reveal">
+<div><div class="kicker">Toàn văn</div><h2>Tất cả review</h2></div>
+<p>Lọc theo học viên, theo buổi, hoặc tìm theo từ khóa (ví dụ: "B2B", "AI", "Zalo", "năng lượng").</p>
+</div>
+<div class="toolbar">
+<label class="search">🔎<input id="q" placeholder="Tìm trong toàn bộ review…" autocomplete="off"></label>
+<select id="fStu"><option value="">Tất cả học viên</option></select>
+<select id="fDate"><option value="">Tất cả buổi học</option></select>
+<button class="reset" id="reset">Xóa lọc</button>
+</div>
+<div class="result-info" id="info"></div>
+<div class="grid" id="list"></div>
+</div>
+</section>
+<section id="nhat-ky" style="background:#f4ede2">
+<div class="wrap diary">
+<div class="diary-intro reveal">
+<div class="kicker">Góc nhìn từ bục giảng</div>
+<h2>Nhật ký giảng viên</h2>
+<p>Không chỉ học viên review, thầy Nam cũng ghi lại một ngày dạy học của mình, từ sáng ngồi hội đồng đến tối đứng lớp và chạy qua cơ sở A xem văn nghệ.</p>
+</div>
+<div class="notebook reveal" id="diary"></div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<div><b>Chiến lược Marketing cho nhà quản trị</b><br>Khoa Quản trị · Đại học Kinh tế TP.HCM (UEH)<br>Giảng viên: Nguyễn Phương Nam</div>
+<div>Nội dung: bài review của học viên, giữ nguyên văn.<br>Tài liệu môn học: <a href="https://dapxe.info/tailieu" target="_blank" rel="noopener">dapxe.info/tailieu</a> · <a href="https://thaynam.top" target="_blank" rel="noopener">thaynam.top</a></div>
+</div>
+</footer>
+<button class="top" id="toTop" aria-label="Lên đầu trang">↑</button>
+<script>
+const STUDENTS={
+An:{name:"Nguyễn Hoàng Ân",c:"#005f69"},
+Nhut:{name:"Lê Phạm Minh Nhựt",c:"#f26f33"},
+Trinh:{name:"Huỳnh Thanh Ngọc Trinh",c:"#8a5cf6"},
+Khang:{name:"Lê Văn Khang",c:"#0ea5e9"},
+Tu:{name:"Phùng Mỹ Tú",c:"#e11d74"},
+Tien:{name:"Nguyễn Ngọc Thủy Tiên",c:"#16a34a"},
+Minh:{name:"Ngô Quang Minh",c:"#b45309"},
+Phuong:{name:"Chu Lý Linh Phương",c:"#7c3aed"},
+Hoang:{name:"Trần Lê Thị Mỹ Hoàng",c:"#0f766e"},
+Ngoc:{name:"Lương Bảo Ngọc",c:"#dc2626"}
+};
+const SESSIONS=[
+["11/11","Làm quen, giới thiệu môn học, văn nghệ"],
+["13/11","Định hướng thị trường & lập kế hoạch tiếp thị"],
+["18/11","Môi trường thị trường, B2B và B2C"],
+["20/11","Ngày Nhà giáo, mở đầu Phân tích khách hàng"],
+["25/11","Thị trường tổ chức, B2B số, vàng, bạc, Bitcoin, Zalo Bot"],
+["27/11","Hành vi khách hàng, Giám đốc Marketing nhí"],
+["02/12","Phân tích đối thủ cạnh tranh"],
+["04/12","Khảo sát thị trường trên đường Trần Quang Diệu"]
+];
+const QUOTES=[
+["Tien","Em có cảm giác như thầy chẳng bao giờ cạn năng lượng, lúc nào cũng nhiệt huyết, hào hứng và tràn đầy sự sáng tạo trong cách truyền đạt.",1],
+["Tu","Khách hàng mua giải pháp chứ không mua sản phẩm: nghe câu này xong em thấy thấm lắm luôn."],
+["Nhut","Chính cách học vừa chơi vừa học ấy đã biến một lớp học tưởng chừng khô khan, nhàm chán trở thành một không gian đầy năng lượng."],
+["Phuong","Định vị không chỉ dành cho sản phẩm hay thương hiệu mà còn có ý nghĩa đối với mỗi cá nhân."],
+["An","Em mong thầy tiếp tục giữ những câu chuyện thực tế, vì đây là điểm giúp bài giảng gần gũi và khác biệt."],
+["Trinh","Từ công việc tư vấn ở PNJ, em thấy việc hỏi khách mua cho dịp gì và dự tính chi bao nhiêu giúp em chọn mẫu sát nhu cầu hơn."],
+["Tien","Dù công nghệ có phát triển đến đâu thì yếu tố con người, sự uy tín và khả năng giữ chữ tín trong kinh doanh vẫn luôn đóng vai trò quan trọng.",1],
+["Hoang","Mẹo dùng Zalo Bot Creator để quản lý thời gian rất hữu ích với người bận rộn và hay quên như em."],
+["Phuong","Tôi không chỉ bán một chiếc xe điện cho học sinh, mà còn bán sự tiện lợi cho người sử dụng và sự an tâm cho người trả tiền."],
+["Ngoc","Buổi học hiệu quả là khi sau giờ học còn đọng lại góc nhìn mới để suy ngẫm và áp dụng vào thực tế."],
+["Minh","Một nội dung thực hành đề cao tính thực tiễn và kỹ năng giao tiếp xã hội trong khía cạnh marketing."],
+["Tu","Mua hàng doanh nghiệp đâu có đơn giản kiểu “thích thì nhích” như tụi em đi mua đồ ăn vặt đâu."]
+];
+const KEYWORDS=[["Thực tế / thực tiễn",/thực t[ếi]/i],["Câu chuyện, kinh nghiệm",/câu chuyện|kinh nghiệm|trải nghiệm/i],["Khách hàng",/khách hàng/i],["Thị trường",/thị trường/i],["Năng lượng, không khí",/năng lượng|không khí|sôi động|vui vẻ/i],["B2B",/B2B/],["AI & công cụ số",/\bAI\b|Zalo|Gemini|Claude|infographic|công cụ/i],["Góp ý, mong muốn",/góp ý|mong/i]];
+let DATA={reviews:[],diary:""};
+const $=s=>document.querySelector(s);
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const initials=n=>{const p=n.split(" ");return (p[p.length-2][0]+p[p.length-1][0]).toUpperCase()};
+const dkey=d=>{const [a,b]=d.split("/");return +b*100+ +a};
+fetch("data.json").then(r=>r.json()).then(d=>{DATA=d;DATA.reviews.sort((a,b)=>dkey(a.date)-dkey(b.date)||a.sv.localeCompare(b.sv));init()}).catch(()=>{$("#list").innerHTML='<div class="empty">Không tải được dữ liệu review.</div>'});
+function init(){
+const R=DATA.reviews;
+const words=R.reduce((s,r)=>s+r.text.split(/\s+/).length,0);
+const counts={students:new Set(R.map(r=>r.sv)).size,reviews:R.length,sessions:new Set(R.map(r=>r.date)).size,words};
+document.querySelectorAll("[data-count]").forEach(el=>animateNum(el,counts[el.dataset.count]));
+$("#quotes").innerHTML=QUOTES.map(([sv,t,f])=>`<div class="quote ${f?"feat":""}" data-sv="${sv}"><p>${esc(t)}</p><div class="who">— ${STUDENTS[sv].name}</div></div>`).join("");
+document.querySelectorAll(".quote").forEach(q=>q.onclick=()=>{setFilter({sv:q.dataset.sv})});
+const kw=KEYWORDS.map(([l,re])=>[l,R.filter(r=>re.test(r.text)).length]);
+$("#kw").innerHTML='<div style="font-size:13px;color:#a9c6c2;margin-bottom:2px">Số bài review nhắc đến…</div>'+kw.map(([l,n])=>`<div class="kw-row"><span>${l}</span><div class="kw-bar"><i data-w="${Math.round(n/R.length*100)}"></i></div><b>${n}</b></div>`).join("");
+$("#timeline").innerHTML=SESSIONS.map(([d,t],i)=>`<button class="step" data-date="${d}"><div class="node">${i+1}</div><div class="date">${d}</div><div class="topic">${t}</div><span class="cnt">${R.filter(r=>r.date===d).length} review</span></button>`).join("");
+document.querySelectorAll(".step").forEach(s=>s.onclick=()=>setFilter({date:s.dataset.date}));
+$("#students").innerHTML=Object.entries(STUDENTS).map(([k,s])=>{const n=R.filter(r=>r.sv===k).length;return `<button class="stu" data-sv="${k}"><div class="avatar" style="background:${s.c}">${initials(s.name)}</div><h4>${s.name}</h4><small>${n} bài review</small><div class="dots">${"<i></i>".repeat(n)}</div></button>`}).join("");
+document.querySelectorAll(".stu").forEach(s=>s.onclick=()=>setFilter({sv:s.dataset.sv}));
+$("#fStu").innerHTML+=Object.entries(STUDENTS).map(([k,s])=>`<option value="${k}">${s.name}</option>`).join("");
+$("#fDate").innerHTML+=SESSIONS.map(([d,t],i)=>`<option value="${d}">Buổi ${d} · ${t.split(",")[0]}</option>`).join("");
+$("#q").oninput=render;$("#fStu").onchange=render;$("#fDate").onchange=render;
+$("#reset").onclick=()=>{$("#q").value="";$("#fStu").value="";$("#fDate").value="";render()};
+render();
+const D=DATA.diary.split("\n").filter(Boolean);
+$("#diary").innerHTML=`<h3>${esc(D[0])}</h3><p class="d">${esc(D[1])}</p>`+D.slice(2).map(l=>`<p class="${/^\d{1,2}h\d{2}/.test(l)?"t":""}">${esc(l)}</p>`).join("");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll("[data-w]").forEach(b=>b.style.width=b.dataset.w+"%");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+}
+function setFilter({sv="",date="",q=""}){
+$("#fStu").value=sv;$("#fDate").value=date;$("#q").value=q;render();
+$("#review").scrollIntoView({behavior:"smooth"});
+}
+function render(){
+const q=$("#q").value.trim(),sv=$("#fStu").value,dt=$("#fDate").value;
+document.querySelectorAll(".stu").forEach(s=>s.classList.toggle("active",s.dataset.sv===sv));
+document.querySelectorAll(".step").forEach(s=>s.classList.toggle("active",s.dataset.date===dt));
+const norm=s=>s.normalize("NFC").toLowerCase();
+const list=DATA.reviews.filter(r=>(!sv||r.sv===sv)&&(!dt||r.date===dt)&&(!q||norm(r.text).includes(norm(q))));
+$("#info").textContent=`Hiển thị ${list.length} / ${DATA.reviews.length} bài review`;
+if(!list.length){$("#list").innerHTML='<div class="empty">Không có review nào khớp bộ lọc.</div>';return}
+const hl=t=>{let h=esc(t);if(q){const re=new RegExp("("+q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","gi");h=h.replace(re,"<mark>$1</mark>")}return h};
+$("#list").innerHTML=list.map(r=>{const s=STUDENTS[r.sv];const long=r.text.length>520;return `<article class="rv"><div class="rv-top"><div class="avatar" style="background:${s.c}">${initials(s.name)}</div><div><b>${s.name}</b><span>${r.session} · ${r.date}/2026</span></div><span class="tag">${r.date}</span></div><div class="rv-body ${long?"long":""} ${q?"open":""}">${hl(r.text)}</div>${long&&!q?'<button class="more">Đọc tiếp ↓</button>':""}</article>`}).join("");
+document.querySelectorAll(".more").forEach(b=>b.onclick=()=>{const body=b.previousElementSibling;const o=body.classList.toggle("open");b.textContent=o?"Thu gọn ↑":"Đọc tiếp ↓"});
+}
+function animateNum(el,to){const t0=performance.now(),dur=1400;const f=n=>n.toLocaleString("vi-VN");(function step(t){const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=f(Math.round(to*e));if(p<1)requestAnimationFrame(step)})(t0)}
+const tt=$("#toTop");addEventListener("scroll",()=>tt.classList.toggle("show",scrollY>700));tt.onclick=()=>scrollTo({top:0,behavior:"smooth"});
+</script>
+</body>
+</html>
